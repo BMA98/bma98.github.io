@@ -148,6 +148,16 @@ h1 {
 
 .bio p + p { margin-top: 0.35rem; }
 
+.bio a {
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-color: rgba(251, 146, 60, 0.5);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s;
+}
+
+.bio a:hover { text-decoration-color: var(--accent); }
+
 /* Profile links as pills */
 .links {
   display: flex;
