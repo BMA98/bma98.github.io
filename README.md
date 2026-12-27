@@ -21,8 +21,8 @@ Plain HTML and CSS. No build step, no dependencies, no JavaScript.
 
 English is served at `/` and Spanish at `/es/`. They are two separate HTML files
 with no shared templating, which is what keeps the site free of a build step and
-of JavaScript. A dropdown in the corner — a `<details>`, like the project panel,
-so it opens without a script — lists the languages, and matching `hreflang` tags
+of JavaScript. A dropdown in the corner — a `<details>`, so it opens without a
+script — lists the languages, and matching `hreflang` tags
 in both heads tell search engines they are translations rather than duplicates.
 
 **Editing one language means editing the other.** Nothing enforces it, so a
