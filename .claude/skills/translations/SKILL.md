@@ -56,8 +56,9 @@ already come up:
 - **Do not translate developer jargon that is used in English in Chile.** backend, frontend,
   endpoints, driver, Team Lead, and the `Backend` / `Frontend` labels on a project card all stay as they
   are. Translating them reads as stilted, not as more Spanish.
-- **My degree on the Spanish page is `Ingeniero Civil`,** in my own words. The English page says
-  "Computer Science Engineer"; neither is a back-translation of the other.
+- **My degree is `Ingeniero Civil en Computación`.** Never shorten it to `Ingeniero Civil`, which
+  reads as a different degree. The English page says "Computer Science Engineer"; the Spanish page
+  uses the real Chilean title, not a back-translation of the English.
 - Keep the tone of the English: plain, first person, no marketing register.
 
 ## The 404 page is one bilingual file, not two
