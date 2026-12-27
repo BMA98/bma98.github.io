@@ -16,7 +16,7 @@ exists in both files.** Nothing fails, nothing warns. Editing the bio in `index.
 stopping there leaves the site telling two different stories depending on which link someone
 opened, and I will not notice until somebody tells me.
 
-So: any edit to prose, any new project panel, any new link — make it twice, in the same commit.
+So: any edit to prose, any new project card, any new link — make it twice, in the same commit.
 Never leave a translation for "the next commit". A half-translated site that is shipped is worse
 than one that was never touched, because the English side looks finished.
 
@@ -32,7 +32,7 @@ must be identical, and that is what makes drift detectable:
 | `<summary>` of the dropdown | `EN` | `ES` |
 | The dropdown's two `<li>` | `English` is a plain `<span aria-current="true">`, `Español` is the link | mirrored |
 | `aria-label` on `nav.lang` | `Language` | `Idioma` |
-| `aria-label` on the mail link | `Email` | `Correo` |
+| Text of the mail link | `Email` | `Correo` |
 | `<meta name="description">` | English | Spanish |
 | Visible prose | English | Spanish |
 
@@ -51,13 +51,13 @@ change.
 Chilean Spanish, written as I would write it, not as a translation reads. Some specifics that have
 already come up:
 
-- **Do not translate proper nouns or project names.** "Movie History" stays "Movie History".
+- **Do not translate proper nouns or project names.** "Year in Film" stays "Year in Film".
   "The Movie Database", "Enerlink", "Universidad de Chile" likewise.
 - **Do not translate developer jargon that is used in English in Chile.** backend, frontend,
-  endpoints, driver, Team Lead, and the `Back` / `Front` / `Demo` button labels all stay as they
+  endpoints, driver, Team Lead, and the `Backend` / `Frontend` labels on a project card all stay as they
   are. Translating them reads as stilted, not as more Spanish.
-- **My degree is `Ingeniero Civil en Computación`.** The English page says "Computer Science
-  Engineer"; the Spanish page uses the real Chilean title, not a back-translation of the English.
+- **My degree on the Spanish page is `Ingeniero Civil`,** in my own words. The English page says
+  "Computer Science Engineer"; neither is a back-translation of the other.
 - Keep the tone of the English: plain, first person, no marketing register.
 
 ## The 404 page is one bilingual file, not two
@@ -85,12 +85,12 @@ moment to reconsider whether a build step is worth it.
 
 ## The dropdown is a `<details>`, and that is deliberate
 
-The language menu is a `<details>`/`<summary>`, the same element the project panel uses. A native
+The language menu is a `<details>`/`<summary>`. A native
 `<select>` would need a script to navigate on change, and a CSS hover menu would be unusable on a
 phone, so `<details>` is the only dropdown that works here without JavaScript.
 
 It inherits one wart from that: clicking elsewhere on the page does not close it, only clicking the
-summary again does. The project panel behaves the same way. That is accepted, not overlooked — do
+summary again does. That is accepted, not overlooked — do
 not add a script to fix it.
 
 ## Do not "fix" this with JavaScript
